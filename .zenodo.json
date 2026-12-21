@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20038: Grand Challenges in Digital Health, Epidemic Surveillance Lead Time, Digital Divide Equity, and Privacy Utility",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20038: Grand Challenges in Digital Health (Kostkova, Front. Public Health 2015)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "digital-health",
+    "public-health",
+    "epidemic-surveillance",
+    "hlth-20038"
+  ]
+}
