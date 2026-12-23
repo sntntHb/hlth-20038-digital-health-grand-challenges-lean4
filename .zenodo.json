@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20038: Grand Challenges in Digital Health, Epidemic Surveillance Lead Time, Digital Divide Equity, and Privacy Utility",
-  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20038: Grand Challenges in Digital Health (Kostkova, Front. Public Health 2015)",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20038: Grand Challenges in Digital Health, Epidemic Surveillance Lead Time, Digital Divide Equity, and Privacy Utility",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20038</strong> (Patty Kostkova, <em>Grand Challenges in Digital Health</em>, <em>Frontiers in Public Health</em>, 2015, DOI: 10.3389/fpubh.2015.00134), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>Grand Challenges in Digital Health, Epidemic Surveillance Lead Time, Digital Divide Equity, and Privacy Utility</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>digital_epidemic_detection_lead_time_gain</code> shows that for cohort scale <code>g &gt; 0</code>, lowering the adverse rate from <code>t0</code> to <code>t1</code> (<code>t1 &lt; t0</code>) yields an exact reduction of <code>g(t0 − t1) &gt; 0</code>; (2) <code>digital_divide_equity_gap_reduction</code> shows that for cohort scale <code>r &gt; 0</code>, raising the rate from <code>a0</code> to <code>a1</code> (<code>a0 &lt; a1</code>) yields an exact gain of <code>r(a1 − a0) &gt; 0</code>; (3) <code>health_data_privacy_consent_utility_threshold</code> (health data privacy consent utility threshold) establishes <code>0 &lt; u · q − d · cP ↔ d · cP &lt; u · q</code>; (4) <code>digital_health_population_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · h0 i) &lt; finSum (fun i =&gt; N i · h1 i)</code>). A concrete exact-rational witness <code>digital_health_witness</code> over <code>RatQ</code> verifies <code>g = 500, t0 = 14, t1 = 3</code> satisfying <code>g·t0 − g·t1 = 5500 ∧ 0 &lt; 9/10·1000 − 1/20·400</code>.</p><p>All proofs are machine-checked in <code>DigitalHealthGrandChallengesResolution.lean</code> (1,159 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent 5,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20038-digital-health-grand-challenges-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -15,5 +15,12 @@
     "public-health",
     "epidemic-surveillance",
     "hlth-20038"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.3389/fpubh.2015.00134",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
